@@ -45,7 +45,7 @@ Passionate about mentoring, clean architecture, and building robust modern appli
 ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Software Testing](https://img.shields.io/badge/Software%20Testing-4B32C3?style=flat-square&logo=testinglibrary&logoColor=white)
 
-**Security & Advanced Topics**  
+**Security**  
 ![JWT / OAuth](https://img.shields.io/badge/OAuth%202.0%20%26%20JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-D32F2F?style=flat-square&logo=auth0&logoColor=white)
 
