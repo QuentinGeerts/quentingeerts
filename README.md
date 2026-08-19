@@ -18,6 +18,9 @@ Passionate about mentoring, clean architecture, and building robust modern appli
 **Backend & Programming**  
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Web API](https://img.shields.io/badge/Web%20API-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
@@ -42,6 +45,10 @@ Passionate about mentoring, clean architecture, and building robust modern appli
 ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Software Testing](https://img.shields.io/badge/Software%20Testing-4B32C3?style=flat-square&logo=testinglibrary&logoColor=white)
 
+**Security & Advanced Topics**  
+![JWT / OAuth](https://img.shields.io/badge/OAuth%202.0%20%26%20JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-D32F2F?style=flat-square&logo=auth0&logoColor=white)
+
 **Analysis & Methodologies**  
 ![UML](https://img.shields.io/badge/UML-00599C?style=flat-square&logo=uml&logoColor=white)
 ![BPMN](https://img.shields.io/badge/BPMN-FF6F00?style=flat-square&logo=diagramsdotnet&logoColor=white)
@@ -58,6 +65,20 @@ Passionate about mentoring, clean architecture, and building robust modern appli
 ![PhpStorm](https://img.shields.io/badge/PhpStorm-000000?style=flat-square&logo=phpstorm&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
 ![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white)
+
+### 🌱 Currently Learning & Exploring
+
+**Active .NET Deep Dive**  
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white)
+![.NET MAUI](https://img.shields.io/badge/.NET%20MAUI-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+
+**DevOps, Cloud & Architecture**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-37474F?style=flat-square&logo=serverless&logoColor=white)
+![Design Patterns](https://img.shields.io/badge/Design%20Patterns-4A148C?style=flat-square&logo=diagramsdotnet&logoColor=white)
 
 ---
 
